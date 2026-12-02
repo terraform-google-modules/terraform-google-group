@@ -8,6 +8,13 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [0.9.0](https://github.com/terraform-google-modules/terraform-google-group/compare/v0.8.0...v0.9.0) (2026-12-02)
+
+
+### Features
+
+* **deps:** Update Terraform Google Provider to v8 ([#91](https://github.com/terraform-google-modules/terraform-google-group/issues/91)) ([059dd78](https://github.com/terraform-google-modules/terraform-google-group/commit/059dd780c102485a54f6c55bc1ba5f4f6acc8add))
+
 ## [0.8.0](https://github.com/terraform-google-modules/terraform-google-group/compare/v0.7.0...v0.8.0) (2025-09-26)
 
 
